@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hear Ye, Hear Ye</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Playfair+Display:ital@0;1&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Full-screen background -->
+  <div class="scene">
+
+    <!-- Envelope + parchment container -->
+    <div class="letter-area">
+
+      <!-- Envelope -->
+      <img src="envelope.png" alt="Envelope" class="envelope" id="envelope">
+
+      <!-- Parchment -->
+      <div class="parchment hidden" id="parchment">
+        <div class="parchment-text">
+
+          <p class="opening">
+            <span class="medieval-cap">H</span>ear ye, hear ye!
+          </p>
+
+          <p>
+            On this first dawn of the New Year, when the bells of time toll anew,
+            let it be known throughout the lands and across the furthest reaches
+            of the realm:
+          </p>
+
+          <p>
+            That the passing year hath laid down its burdens, and the coming year
+            rides forth with banners of hope unfurled. May thy halls be warmed by
+            laughter, thy table never bare, and thy spirit fortified as castle
+            stone against all trials.
+          </p>
+
+          <p>
+            By ink and will, this message is set forth as a blessing—
+            May fortune favor thy path, and may honor and joy walk beside thee
+            through all the days yet unwritten.
+          </p>
+
+          <p class="signature">
+            Aditya Lenka
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="backgroundMusic" src="background.mp3" loop></audio>
+  <audio id="openSound" src="open.mp3"></audio>
+  <audio id="closeSound" src="open.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
